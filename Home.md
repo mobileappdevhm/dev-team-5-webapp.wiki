@@ -9,5 +9,5 @@ Click on this [link](https://docs.google.com/document/d/1q0kbc0x9nYNyymVENFFn208
 By cloning the repository make sure to follow these instructions: <br>
   * you need a actual version from node.js on your running system 
   * you have to install the angular framework [Angular Getting Started](https://cli.angular.io/)
-  * every time the project use the command **npm install** to install the actual frameworks for Angular
+  * update your project with the command **npm install** to install the actual frameworks for Angular
   * run the project from command line with **ng serve --open** in a tool of your choice Visual Studio Code, Webstorm etc.
