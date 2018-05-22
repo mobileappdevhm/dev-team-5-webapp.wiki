@@ -15,4 +15,6 @@ This is realized with the help of ArrayList. In each ArrayList there are the cou
 ## Favorizing courses
 
 By clicking at the heart-Button you can favorize courses which will be realized with a PUT-Request. After favorizing they will be sent to a local database of a local computer. 
-![Courses](https://drive.google.com/open?id=1IFaiJSASQBxsL8KKf2jkdGXwE-jKXrNn)
+
+# Sequence of the Request
+[Course List Flow](https://drive.google.com/drive/folders/1jWIzHvFCLU0MlxJngaSqbzwhEIby0emq)
