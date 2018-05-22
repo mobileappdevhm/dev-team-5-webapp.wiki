@@ -10,7 +10,7 @@ Next thing to do is to activate the Google Maps JavaScript API Service
 The next step is to bind them nto Angular CLI. You'll need the library Angular Google Maps (AGM). To install them write the follwing command in the command shell: 
 "npm install @agm/core –save"
 
-If there are any problems to run the program install this tools via command line too: 
+If you are encounting problems to run the program install this tools via command line too: 
 "npm install rxjs@6 rxjs-compat@6 --save"
 
 Here there is a little guide for the Angular Google Maps Integration of our project 
