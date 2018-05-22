@@ -1,4 +1,14 @@
 The following explains which tools were used to use to show the locations in our Web App
 
+# API-Key
 First of all we obtained an API-key from the Google Website. You can find the link [here](https://accounts.google.com/signin/v2/identifier?service=cloudconsole&passive=1209600&osid=1&continue=https%3A%2F%2Fconsole.developers.google.com%2Fdcredirect&followup=https%3A%2F%2Fconsole.developers.google.com%2Fdcredirect&flowName=GlifWebSignIn&flowEntry=ServiceLogin).
 
+# Angular Google Maps
+The next step is to bind them nto Angular CLI. You'll need the library Angular Google Maps (AGM). To install them write 
+the follwing command in the command shell: 
+"npm install @agm/core –save"
+
+If there are any problems to run the program install this tools via command line too: 
+"npm install rxjs@6 rxjs-compat@6 --save"
+
+Here there is a little guide for the Angular Google Maps Integration of our project [Angular Google Maps (AGM)](https://angular-maps.com/guides/getting-started/#setting-up-angular-google-maps)
