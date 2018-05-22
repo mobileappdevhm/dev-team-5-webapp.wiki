@@ -5,12 +5,12 @@ To obtain the informations about the courses of each department we use the apis 
 ## Showing and displaying all courses in the app
 
 To obtain the informations about each faculties we have to do a HTTP GET-Request at the NINE-Server. 
-The response is a JSON-Object which will be shown with the Observable Library from Angular
+The response is a JSON-Object which will be saved in Observable with the Observable Library from Angular.
 
 ## Splitting up the observable array
 
-After receiving the observable array the next task is to split the observable into several parts for each department.
-This is realized with help of ArrayList. In each ArrayList there are the courses for each department.
+After receiving the information, which is saved in the Observable array the next step is to split this one into several parts for each department.
+This is realized with the help of ArrayList. In each ArrayList there are the courses for each department.
 
 ## Favorizing courses
 
