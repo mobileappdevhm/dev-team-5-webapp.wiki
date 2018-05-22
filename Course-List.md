@@ -1,3 +1,17 @@
-## Course List
+# Course List
 
-To obtain the informations about the courses of each department we use the link at [NINE](https://nine.wi.hm.edu/)
+To obtain the informations about the courses of each department we use the apis at the [NINE](https://nine.wi.hm.edu/) page for each faculty.
+
+## Showing and displaying all courses in the app
+
+To obtain the informations about each faculties we have to do a HTTP GET-Request at the NINE-Server. 
+The response is a JSON-Object which will be shown with the Observable Library from Angular
+
+## Splitting up the observable array
+
+After receiving the observable array the next task is to split the observable into several parts for each department.
+This is realized with help of ArrayList. In each ArrayList there are the courses for each department.
+
+## Favorizing courses
+
+By clicking at the heart-Button you can favorize courses which will be realized with a PUT-Request. After favorizing they will be sent to a local database of a local computer. 
