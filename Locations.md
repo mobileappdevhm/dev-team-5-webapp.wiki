@@ -7,7 +7,7 @@ First of all we obtained an API-key from the Google Website. You can find it [he
 Next thing to do is to activate the Google Maps JavaScript API Service
  
 ## Angular Google Maps
-The next step is to bind them nto Angular CLI. You'll need the library Angular Google Maps (AGM). To install them write the follwing command in the command shell: <br>
+The next step is to bind them into Angular CLI. You'll need the library Angular Google Maps (AGM). To install them write the follwing command in the command shell: <br>
 "npm install @agm/core –save"
 
 If you are encounting problems to run the program install this tools via command line too: <br>
