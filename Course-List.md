@@ -1,5 +1,3 @@
-# Course List
-
 To obtain the informations about the courses of each department we use the apis at the [NINE](https://nine.wi.hm.edu/) page for each faculty.
 
 ## Showing and displaying all courses in the app
