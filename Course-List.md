@@ -15,4 +15,4 @@ This is realized with the help of ArrayList. In each ArrayList there are the cou
 By clicking at the heart-Button you can favorize courses which will be realized with a PUT-Request. After favorizing they will be sent to a local database of a local computer. 
 
 ## Sequence of the Request
-[Flow Chart](https://drive.google.com/file/d/1IFaiJSASQBxsL8KKf2jkdGXwE-jKXrNn/view?usp=sharing)
+[Sequence Diagram](https://drive.google.com/file/d/1IFaiJSASQBxsL8KKf2jkdGXwE-jKXrNn/view?usp=sharing)
