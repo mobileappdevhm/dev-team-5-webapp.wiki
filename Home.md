@@ -11,8 +11,8 @@ By cloning the repository make sure to follow these instructions: <br>
   * run the project from command line with **ng serve --open** in a tool of your choice like <br>
     **[Visual Studio Code](https://code.visualstudio.com/docs/setup/setup-overview)**, 
     **[Webstorm](https://www.jetbrains.com/webstorm/download/#section=windows)**, etc.
-  * make sure you have installed the **Cors Toggle** tool under the Google Chrome Web-Browser <br>
-    Settings --> Extensions --> Open Chrome Web Store or click this [link](https://bit.ly/2KQbOkn)
+  * make sure you have installed the **[Cors Toggle](https://bit.ly/2KQbOkn)** tool under Google Chrome <br>
+    Settings --> Extensions --> Open Chrome Web Store 
 
 ## Documentation 
  * [Course List](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Course-List)
