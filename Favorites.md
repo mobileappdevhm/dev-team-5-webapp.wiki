@@ -6,3 +6,6 @@ When clicking on the Favorite-Page a GET Request to the local server will be don
 
 # De-favorizing courses 
 By clicking on the Heart-Button the chosen courses will be deleted. A HTTP DELETE Request will be done on the local server an the page will be refreshed with the actual favorized things.
+
+# Sequence 
+[Sequence Diagram](https://drive.google.com/file/d/1J-HPpXKWycGepFEwiVWYHEzvBUGt22iv/view?usp=sharing)
