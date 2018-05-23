@@ -10,10 +10,7 @@ By cloning the repository make sure to follow these instructions: <br>
   * update your project with the command **npm install** to install the actual frameworks for Angular
   * run the project from command line with **ng serve --open** in a tool of your choice like Visual Studio Code, Webstorm etc.
   * make sure you have installed the **Cors Toggle** tool under the Google Chrome Web-Browser <br>
-    - go to Settings
-    - then Extensions
-    - Open Chrome Web Store 
-    - or click this [link](https://bit.ly/2KQbOkn)
+    Settings --> Extensions --> Open Chrome Web Store or click this [link](https://bit.ly/2KQbOkn)
 
 ## Documentation 
  * [Course List](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Course-List)
