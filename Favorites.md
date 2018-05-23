@@ -1,11 +1,11 @@
 On this page there will be displayed the favorized courses from the student.
 
-# Listing favorite courses in the app
+## Listing favorite courses in the app
 
 When clicking on the Favorite-Page a GET Request to the local server will be done. The request will show the actual courses of the students that he favorized.
 
-# De-favorizing courses 
+## De-favorizing courses 
 By clicking on the Heart-Button the chosen courses will be deleted. A HTTP DELETE Request will be done on the local server an the page will be refreshed with the actual favorized things.
 
-# Sequence 
+## Sequence 
 [Sequence Diagram](https://drive.google.com/file/d/1J-HPpXKWycGepFEwiVWYHEzvBUGt22iv/view?usp=sharing)
