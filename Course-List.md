@@ -15,4 +15,4 @@ This is realized with the help of Arrays. Each Array element represents one cour
 By clicking at the heart-Button you can favorize courses which will be realized with a PUT-Request on a local server which saves user data. Later this local server will be replaced by the NINE-Server.
 
 ## Sequence of the Request
-[Sequence Diagram](https://drive.google.com/file/d/1IFaiJSASQBxsL8KKf2jkdGXwE-jKXrNn/view?usp=sharing)
+[Sequence Diagram](https://drive.google.com/file/d/1Trd08ZC5kflIqs1CvCVcuB0wqMltk5WP/view?usp=sharing)
