@@ -2,7 +2,7 @@ To obtain the informations about the courses of each department we use the API's
 
 ## Showing and displaying all courses in the app
 
-To obtain the informations about each faculties we have to do a HTTP GET-Request at the NINE-Server. 
+To obtain the informations about each course we have to do a HTTP GET-Request at the NINE-Server. 
 The response is a JSON-Object which will be saved in Observable with the Observable Library from Angular.
 
 ## Splitting up the observable object
