@@ -1,7 +1,7 @@
 The following explains which tools were used to show the locations in our Web App
 
 ## API-Key
-First of all we obtained an API-key from Google as a transitional solution for using the maps on Locations site. You can obtain a key [here](https://accounts.google.com/signin/v2/identifier?service=cloudconsole&passive=1209600&osid=1&continue=https%3A%2F%2Fconsole.developers.google.com%2Fdcredirect&followup=https%3A%2F%2Fconsole.developers.google.com%2Fdcredirect&flowName=GlifWebSignIn&flowEntry=ServiceLogin). You need an google account for doing this step.
+First of all we obtained an API-key from Google as a transitional solution for using the maps on our Locations site. You can obtain a key [here](https://accounts.google.com/signin/v2/identifier?service=cloudconsole&passive=1209600&osid=1&continue=https%3A%2F%2Fconsole.developers.google.com%2Fdcredirect&followup=https%3A%2F%2Fconsole.developers.google.com%2Fdcredirect&flowName=GlifWebSignIn&flowEntry=ServiceLogin). You need an google account for doing this step.
 
 ## Google Maps JavaScript API
 Next thing to do is to activate the Google Maps JavaScript API Service
