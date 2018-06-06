@@ -15,10 +15,12 @@ By cloning the repository make sure to follow these instructions: <br>
     Settings --> Extensions --> Open Chrome Web Store 
 
 ## Documentation 
- * [Course List](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Course-List)
- * [Contact](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Contact)
- * [Favorites](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Favorites)
- * [Locations](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Locations)
+
  * [Login](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Login)
  * [Profile](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Profile)
+ * [Course List](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Course-List) 
+ * [Favorites](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Favorites)
+ * [Locations](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Locations)
+ * [Contact](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Contact)
+ * [Code Coverage](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Code-Coverage)
  * [Unit Tests](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Unit-Tests)
