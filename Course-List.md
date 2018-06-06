@@ -10,6 +10,8 @@ The response is a JSON-Object which will be saved in Observable with the Observa
 After receiving the information, which is saved in the Observable object the next step is to split this one into several parts for each course.
 This is realized with the help of Arrays. Each Array element represents one course.
 
+## Course Description
+
 ## Favorizing courses
 
 By clicking at the heart-Button you can favorize courses which will be realized with a PUT-Request on a local server which saves user data. Later this local server will be replaced by the NINE-Server.
