@@ -4,6 +4,6 @@
   - Command (**- ng test --karma in .travis.yml**)
 * Testing manually
   - Command (**ng test**)
-  
+* for code coverage we used this tool you can find it here
 
 
