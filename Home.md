@@ -16,6 +16,7 @@ By cloning the repository make sure to follow these instructions: <br>
 
 ## Documentation 
  * [Course List](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Course-List)
+ * [Contact](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Contact)
  * [Favorites](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Favorites)
  * [Locations](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Locations)
  * [Unit Tests](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Unit-Tests)
