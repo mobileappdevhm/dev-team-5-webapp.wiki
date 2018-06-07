@@ -4,6 +4,6 @@
   - Command (**- ng test --karma in .travis.yml**)
 * Testing manually
   - Command (**ng test**)
-* For code coverage we used [coveralls](https://coveralls.io/)
+* For code coverage we used **[coveralls](https://coveralls.io/)**
 
 
