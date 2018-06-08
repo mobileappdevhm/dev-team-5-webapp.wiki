@@ -5,7 +5,6 @@
 * Testing manually
   - Command (**ng test**)
 * For code coverage we used **[coveralls](https://coveralls.io/)**
-  - It syncs, similar to Travis CI, automatically when pushing code to the repo and shows the percentage of the coverage  
-    of the current code 
+  - It syncs, similar to Travis CI, automatically when pushing code to the repo and shows the percentage of the coverage
 
 
