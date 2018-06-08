@@ -2,7 +2,7 @@
 Shows user information of the student 
 
 ## Taken courses
-The student can see how many ECTS he earned by visiting Courses in English (feature need to be implemented)
+The student can see how many ECTS he earned by visiting Courses in English (missing, must be implemented)
 
 ## Schedule 
 Ability to watch the courses which will take place in the further future can be obtained by the profile view 
