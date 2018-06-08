@@ -23,4 +23,4 @@ By cloning the repository make sure to follow these instructions: <br>
  * [Schedule](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Schedule)
  * [Locations](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Locations)
  * [Contact](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Contact)
- * [Unit Tests](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Unit-Tests)
+ * [Unit Testing and Coverage](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Unit-Tests)
