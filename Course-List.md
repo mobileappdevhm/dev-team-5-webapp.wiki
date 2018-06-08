@@ -15,6 +15,7 @@ This is realized with the help of Arrays. Each Array element represents one cour
 With the updated NINE-API we could now obtain more informations about a course and put them in a dedicated description page. The following items from JSON-Object response will be displayed: 
 
 * Course name as title
+* Description (no value at the moment)
 * Start date in [month date year time(AM/PM)] format
 * Room
 * Campus
