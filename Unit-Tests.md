@@ -6,5 +6,6 @@
   - Command (**ng test**)
 * For code coverage we used **[coveralls](https://coveralls.io/)**
   - It syncs, similar to Travis CI, automatically when pushing code to the repo and shows the percentage of the coverage
-
+* Setting up coveralls for node js (things to do):
+  - **npm install coveralls --save-dev**
 
