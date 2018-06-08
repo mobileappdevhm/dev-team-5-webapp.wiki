@@ -1,6 +1,6 @@
 # Welcome to the dev-team-5-webapp wiki!
 
-Click on this [link](https://docs.google.com/document/d/1q0kbc0x9nYNyymVENFFn20803NOMIo6Vi_Fe3xyy7qY/edit?usp=sharing) to read our Backlog to Sprint 1 on Google Docs
+Click on this [link](https://docs.google.com/document/d/1q0kbc0x9nYNyymVENFFn20803NOMIo6Vi_Fe3xyy7qY/edit?usp=sharing) to read our Backlogs (Sprint 1 - Sprint 3) on Google Docs
 
 ## Setting up the project 
 
