@@ -1,3 +1,3 @@
 ## Implementation of the Google Analytics in Angular
-First of all we've tried an did it finally to show the activities on the Google Analytics Page.
-Now we are trying to bind the activity 
+We've bind the location of our Web App into Google Analytics to show the activities on the CiE App. 
+We can show how many users are online on the app via live counter. Also the location on which site he is can be seen on the site. 
