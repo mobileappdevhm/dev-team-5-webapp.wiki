@@ -11,3 +11,4 @@
 * Setting up coveralls for node js (things to do):
   - **npm install coveralls --save-dev**
 
+## User Interface Testing (UI Testing)
