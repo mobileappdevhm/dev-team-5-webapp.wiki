@@ -14,7 +14,7 @@ By cloning the repository make sure to follow these instructions: <br>
   * make sure you have installed the **[Cors Toggle](https://bit.ly/2KQbOkn)** tool under Google Chrome <br>
     Settings --> Extensions --> Open Chrome Web Store 
 
-## Local JSON Server
+## Local JSON Server (Transitional Solution)
 
 For now we're storing data on a local JSON-Server. Make sure to follow the instructions of the link below for setting up a local JSON-Server for course-api-requests on the NINE-Server. No course can be favorized if this feature misses. <br><br>
 **[Setting up local JSON Server](https://medium.com/codingthesmartway-com-blog/create-a-rest-api-with-json-server-36da8680136d)**
