@@ -27,5 +27,6 @@ By cloning the repository make sure to follow these instructions: <br>
  * [Favorites](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Favorites)
  * [Schedule](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Schedule)
  * [Locations](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Locations)
+ * [Firebase Analytics](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Firebase-Analytics)
  * [Contact](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Contact)
  * [Unit Testing and Coverage](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Unit-Tests)
