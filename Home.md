@@ -8,7 +8,7 @@ For now we're storing data on a local JSON-Server. Make sure to follow the instr
 **[Setting up local JSON Server](https://medium.com/codingthesmartway-com-blog/create-a-rest-api-with-json-server-36da8680136d)**
 
 ## Hosting on cie.cs.hm.edu
-At the moment we're trying to host our Web App on the cie.cs.hm.edu Server.
+At the moment we're trying to host our Web App on the cie.cs.hm.edu Server. So the local JSON Server part won't be needed anymore because we will store the data there.
 
 ## Setting up the project 
 
