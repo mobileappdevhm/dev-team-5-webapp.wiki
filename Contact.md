@@ -7,7 +7,7 @@ We've decided us for this solution, because there is no NINE API yet and there w
 be none in the further future which delivers us the information about
 each professor and his contact data. That's the reason why we've used those external links.
 <br><br>
-**The way it's been linked is following:**
+## Linking Process
  * you click on the area of the faculty on the contact page
  * after clicking it a tab with the professors list will appear in the browser
 
