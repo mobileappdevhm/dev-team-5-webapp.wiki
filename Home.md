@@ -2,14 +2,6 @@
 
 Click on this [link](https://docs.google.com/document/d/1q0kbc0x9nYNyymVENFFn20803NOMIo6Vi_Fe3xyy7qY/edit?usp=sharing) to read our Backlogs (Sprint 1 - Sprint 3) on Google Docs
 
-## Local JSON Server
-
-For now we're storing data on a local JSON-Server. Make sure to follow the instructions of the link below for setting up a local JSON-Server for course-api-requests on the NINE-Server. No course can be favorized if this feature misses. <br><br>
-**[Setting up local JSON Server](https://medium.com/codingthesmartway-com-blog/create-a-rest-api-with-json-server-36da8680136d)**
-
-## Hosting on cie.cs.hm.edu
-At the moment we're trying to host our Web App on the cie.cs.hm.edu Server. So the local JSON Server won't be needed anymore because we will be able to store the user data there.
-
 ## Setting up the project 
 
 By cloning the repository make sure to follow these instructions: <br>
@@ -21,6 +13,14 @@ By cloning the repository make sure to follow these instructions: <br>
     **[Webstorm](https://www.jetbrains.com/webstorm/download/#section=windows)**, etc.
   * make sure you have installed the **[Cors Toggle](https://bit.ly/2KQbOkn)** tool under Google Chrome <br>
     Settings --> Extensions --> Open Chrome Web Store 
+
+## Local JSON Server
+
+For now we're storing data on a local JSON-Server. Make sure to follow the instructions of the link below for setting up a local JSON-Server for course-api-requests on the NINE-Server. No course can be favorized if this feature misses. <br><br>
+**[Setting up local JSON Server](https://medium.com/codingthesmartway-com-blog/create-a-rest-api-with-json-server-36da8680136d)**
+
+## Hosting on cie.cs.hm.edu
+At the moment we're trying to host our Web App on the cie.cs.hm.edu Server. So the local JSON Server won't be needed anymore because we will be able to store the user data there.
 
 ## Documentation 
 
