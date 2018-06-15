@@ -29,4 +29,4 @@ By cloning the repository make sure to follow these instructions: <br>
  * **[Locations](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Locations)**
  * **[Google Analytics](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Firebase-Analytics)**
  * **[Contact](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Contact)**
- * **[Unit Testing and Coverage](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Unit-Tests)**
+ * **[Unit Testing and Coverage](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Unit-Testing-and-Coverage)**
