@@ -6,7 +6,7 @@ Click on this [link](https://docs.google.com/document/d/1q0kbc0x9nYNyymVENFFn208
 
 By cloning the repository make sure to follow these instructions: <br>
   * you need an actual version from **[node.js & NPM](http://blog.teamtreehouse.com/install-node-js-npm-windows)** on your 
-    running system (follow the instructions of the link) <br>
+    running system <br> (follow the instructions of the link) <br>
     **Important: Install the LTS package of node.js**
   * then install the **[angular framework](https://cli.angular.io/)** 
   * update your project with the command **npm install** to install actual packages for Angular
