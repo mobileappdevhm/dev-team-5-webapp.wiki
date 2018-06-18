@@ -11,7 +11,7 @@ By cloning the repository make sure to follow these instructions: <br>
   * run the project from the command line with **ng serve --open** in a tool of your choice like <br>
     **[Visual Studio Code](https://code.visualstudio.com/docs/setup/setup-overview)**, 
     **[Webstorm](https://www.jetbrains.com/webstorm/download/#section=windows)**, etc. <br>
-    **(make sure that you use Google Chrome as browser for full functionality of every app feature)**
+    **(make sure to use Google Chrome as browser for full functionality of every app feature)**
   * make sure you have installed the **[Cors Toggle](https://bit.ly/2KQbOkn)** tool under Google Chrome <br>
     Settings --> Extensions --> Open Chrome Web Store 
 
