@@ -15,7 +15,7 @@ By cloning the repository make sure to follow these instructions: <br>
     **[Webstorm](https://www.jetbrains.com/webstorm/download/#section=windows)**, etc. <br>
     **Note: Use Google Chrome as browser for full functionality of every app feature!!!**
   * make sure you have installed the **[Cors Toggle](https://bit.ly/2KQbOkn)** tool under Google Chrome <br>
-    Settings --> Extensions --> Open Chrome Web Store 
+    **Settings --> Extensions --> Open Chrome Web Store** 
 
 ## Local JSON Server (Transitional Solution)
 
