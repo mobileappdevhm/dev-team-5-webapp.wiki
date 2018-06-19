@@ -1,0 +1,1 @@
+## App follows the latest actualizations of the new data security guidelines introduced on May 25 2018
