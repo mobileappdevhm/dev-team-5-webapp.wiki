@@ -25,6 +25,9 @@ For now we're storing data on a local JSON-Server. Make sure to follow the instr
 ## Hosting on cie.cs.hm.edu (in progress)
 At the moment we're trying to host our Web App on the cie.cs.hm.edu Server. So the local JSON Server won't be needed anymore because we will be able to store the user data there.
 
+## Data Security Guidelines (GDPR)
+The CiE App follows the latest actualizations of the new data security guidelines introduced on May 25 2018.
+
 ## Documentation 
 
  * **[Login](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Login)**
