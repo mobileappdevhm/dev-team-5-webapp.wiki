@@ -28,6 +28,8 @@ At the moment we're trying to host our Web App on the cie.cs.hm.edu Server. So t
 ## Data Security Guidelines (GDPR)
 The CiE App follows the latest actualizations of the new data security guidelines introduced on May 25 2018.
 
+## Icon of the CiE App
+
 ## Documentation 
 
  * **[Login](https://github.com/mobileappdevhm/dev-team-5-webapp/wiki/Login)**
