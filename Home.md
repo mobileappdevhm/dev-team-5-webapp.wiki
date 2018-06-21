@@ -29,6 +29,7 @@ At the moment we're trying to host our Web App on the cie.cs.hm.edu Server. So t
 The CiE App follows the latest actualizations of the new data security guidelines introduced on May 25 2018.
 
 ## Icon of the CiE App
+**Preview of the [CiE Icon](https://drive.google.com/file/d/1OXJe0h9xBOOq8fHfweAoq6AOX8Cc-14S/view?usp=sharing)**
 
 ## Documentation 
 
