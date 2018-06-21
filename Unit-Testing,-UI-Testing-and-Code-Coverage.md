@@ -17,3 +17,7 @@
   **npm install protractor --save-dev**
 * Make sure that Jasmine is installed like Karma for Unit Tests: <br>
   **npm install jasmine-spec-reporter --save-dev**
+* Running e2e Tests 
+  - on the console: **ng e2e**
+  - on a specified port with opening the browser to show activity of the test itself:
+    **ng e2e --port <port number>**
