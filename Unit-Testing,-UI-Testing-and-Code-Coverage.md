@@ -15,5 +15,5 @@
 * For UI Tests Angular Framework uses an end-2-end testing framework called **[Protractor](https://www.protractortest.org/#/)** <br>
 * Install it with the command: <br> 
   **npm install protractor --save-dev**
-* Make sure that Jasmine is installed similar to Karma: <br>
+* Make sure that Jasmine is installed like Karma for Unit Tests: <br>
   **npm install jasmine-spec-reporter --save-dev**
