@@ -12,7 +12,7 @@
   - **npm install coveralls --save-dev**
 
 ## User Interface (UI) Testing 
-* For UI Tests Angular Framework uses an end-2-end testing framework called **[Protractor](https://www.protractortest.org/#/)** <br>
+* For UI Tests Angular uses an end-2-end testing Framework called **[Protractor](https://www.protractortest.org/#/)** <br>
 * Install it with the command: <br> 
   **npm install protractor --save-dev**
 * Make sure that Jasmine is installed like Karma for Unit Tests: <br>
