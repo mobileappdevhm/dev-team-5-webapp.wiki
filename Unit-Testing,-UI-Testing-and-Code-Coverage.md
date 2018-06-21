@@ -20,4 +20,4 @@
 * Running e2e Tests 
   - on the console: <br> **ng e2e**
   - on a specified port with opening the browser to show activity of the test itself: <br>
-    **ng e2e --port <port number>**
+    **ng e2e --port "portNumber"**
